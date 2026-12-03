@@ -140,6 +140,18 @@ function TcoCalculator() {
         </div>
       </div>
 
+      <div className="mt-6 rounded-xl border border-foreground/10 bg-foreground/[0.015] p-4">
+        <p className="text-[0.65rem] font-semibold uppercase tracking-wide text-foreground/60">
+          Supuestos utilizados en este cálculo
+        </p>
+        <ul className="mt-2 space-y-1 text-[0.7rem] leading-relaxed text-muted-foreground">
+          <li>• Se asume reemplazo completo al cumplir la vida útil indicada, sin valor residual de la batería anterior.</li>
+          <li>• No incluye costo de instalación, financiamiento ni inflación durante el horizonte de análisis.</li>
+          <li>• La vida útil real depende de tu uso efectivo (ciclos diarios, temperatura, profundidad de descarga) — estos valores son de referencia, no una garantía.</li>
+          <li>• El mantenimiento de litio se asume nulo; el de plomo-ácido solo se cuenta si lo ingresas arriba.</li>
+        </ul>
+      </div>
+
       {hasInputs ? (
         <div className="mt-6 space-y-3">
           <div className="flex items-center justify-between rounded-xl border border-foreground/10 bg-foreground/[0.02] p-4">
@@ -160,7 +172,7 @@ function TcoCalculator() {
           </div>
           <p className="text-center text-sm text-muted-foreground">
             {difference > 0
-              ? `En ${years} años, el litio te ahorraría aproximadamente Bs ${Math.round(difference).toLocaleString("es-BO")} frente al plomo-ácido, con estos datos.`
+              ? `Con estos datos, el litio podría representar un ahorro estimado de Bs ${Math.round(difference).toLocaleString("es-BO")} frente al plomo-ácido en ${years} años — no es una cifra garantizada, depende de tu uso real.`
               : difference < 0
               ? `Con estos datos, el plomo-ácido resulta más económico en ${years} años — depende mucho de tu uso real y del precio de litio que cotices.`
               : "Ambos escenarios resultan equivalentes con estos datos."}

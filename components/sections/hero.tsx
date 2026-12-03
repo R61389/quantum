@@ -8,11 +8,9 @@ import { Badge } from "@/components/ui/badge";
 import { TextReveal } from "@/components/motion/text-reveal";
 import { MagneticButton } from "@/components/motion/magnetic-button";
 import { IsotopeCanvas } from "@/components/motion/isotope-canvas";
-import { useAssistant } from "@/components/assistant/context";
+import { ForkliftIllustration } from "@/components/motion/forklift-illustration";
 
 export function Hero() {
-  const { openAssistant } = useAssistant();
-
   return (
     <section
       id="top"
@@ -32,7 +30,7 @@ export function Hero() {
         }}
       />
 
-      <div className="container relative">
+      <div className="container relative grid items-center gap-16 lg:grid-cols-[1.1fr_0.9fr]">
         <div className="max-w-2xl">
           <motion.div
             initial={{ opacity: 0, y: 14 }}
@@ -47,7 +45,8 @@ export function Hero() {
 
           <TextReveal
             as="h1"
-            text="Cuéntanos qué necesitas. Diseñamos tu solución energética."
+            text="Tu operación no puede detenerse."
+            trigger="mount"
             className="mt-6 max-w-xl text-balance text-4xl font-semibold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-[3.4rem]"
           />
 
@@ -57,10 +56,9 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.55 }}
             className="mt-6 max-w-lg text-balance text-lg leading-relaxed text-muted-foreground"
           >
-            No vendemos baterías: resolvemos desafíos energéticos de
-            industria, logística, minería, manufactura y agroindustria —
-            con soluciones de almacenamiento diseñadas a la medida de tu
-            operación, no packs genéricos de catálogo.
+            Soluciones avanzadas en baterías de litio para empresas e
+            industrias que necesitan energía, rendimiento y continuidad
+            operativa.
           </motion.p>
 
           <motion.div
@@ -70,24 +68,19 @@ export function Hero() {
             className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center"
           >
             <MagneticButton>
-              <Button
-                size="lg"
-                className="w-full sm:w-auto"
-                onClick={() => openAssistant("comercial")}
-              >
-                Diseña tu Solución
-                <ArrowRight className="h-4 w-4" />
+              <Button asChild size="lg" className="w-full sm:w-auto">
+                <a href="#cotizador">
+                  Solicitar cotización
+                  <ArrowRight className="h-4 w-4" />
+                </a>
               </Button>
             </MagneticButton>
             <MagneticButton>
-              <Button
-                size="lg"
-                variant="outline"
-                className="w-full sm:w-auto"
-                onClick={() => openAssistant("diagnostico")}
-              >
-                <MessageCircle className="h-4 w-4" />
-                Hablar con un Ingeniero
+              <Button asChild size="lg" variant="outline" className="w-full sm:w-auto">
+                <a href="#industrial">
+                  <MessageCircle className="h-4 w-4" />
+                  Descubrir nuestras soluciones
+                </a>
               </Button>
             </MagneticButton>
           </motion.div>
@@ -110,6 +103,20 @@ export function Hero() {
             ))}
           </motion.div>
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.94 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
+          className="glass-strong hidden rounded-3xl p-6 lg:block"
+        >
+          <p className="text-center text-xs font-medium uppercase tracking-[0.2em] text-quantum-navy-light">
+            Energía Industrial en Marcha
+          </p>
+          <div className="mt-4">
+            <ForkliftIllustration interactive={false} />
+          </div>
+        </motion.div>
       </div>
 
       <motion.a

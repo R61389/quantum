@@ -1,9 +1,11 @@
 import { Navbar } from "@/components/sections/navbar";
 import { Hero } from "@/components/sections/hero";
-import { QuoteBuilder } from "@/components/sections/quote-builder";
 import { IndustrialSolutions } from "@/components/sections/industrial-solutions";
-import { NeedHelper } from "@/components/sections/need-helper";
+import { QuoteBuilder } from "@/components/sections/quote-builder";
+import { ProductCatalog } from "@/components/sections/product-catalog";
 import { LeadAcidVsLithium } from "@/components/sections/lead-acid-vs-lithium";
+import { FleetEvaluation } from "@/components/sections/fleet-evaluation";
+import { NeedHelper } from "@/components/sections/need-helper";
 import { CoverageMap } from "@/components/sections/coverage-map";
 import { LifetimePartner } from "@/components/sections/lifetime-partner";
 import { LifecycleRecycling } from "@/components/sections/lifecycle-recycling";
@@ -27,10 +29,12 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <QuoteBuilder />
         <IndustrialSolutions />
-        <NeedHelper />
+        <QuoteBuilder />
+        <ProductCatalog />
         <LeadAcidVsLithium />
+        <FleetEvaluation />
+        <NeedHelper />
         <CoverageMap />
         <LifetimePartner />
         <LifecycleRecycling />

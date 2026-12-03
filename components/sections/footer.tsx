@@ -2,7 +2,8 @@ import { Zap, Mail, Phone, MapPin, Linkedin, Instagram, Facebook, Youtube } from
 
 const footerNav = {
   Empresa: [
-    { label: "Cotizador", href: "#cotizador" },
+    { label: "Catálogo de Baterías", href: "#catalogo" },
+    { label: "Evaluación de Flota", href: "#evaluacion-flota" },
     { label: "Garantía y Soporte", href: "#garantia" },
     { label: "Soporte en Bolivia", href: "#soporte-bolivia" },
     { label: "Reciclaje", href: "#reciclaje" },
@@ -10,6 +11,7 @@ const footerNav = {
   ],
   Soluciones: [
     { label: "Industrial y Montacargas", href: "#industrial" },
+    { label: "Cotizador", href: "#cotizador" },
     { label: "Plomo vs Litio", href: "#plomo-vs-litio" },
     { label: "Soluciones Personalizadas", href: "#soluciones" },
     { label: "Energía Solar", href: "#soluciones" },

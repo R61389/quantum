@@ -20,6 +20,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { TextReveal } from "@/components/motion/text-reveal";
 import { StaggerGroup, StaggerItem } from "@/components/motion/scroll-reveal";
+import { ForkliftIllustration } from "@/components/motion/forklift-illustration";
 import { useAssistant } from "@/components/assistant/context";
 import { buildWhatsAppLink } from "@/lib/assistant/whatsapp";
 
@@ -40,44 +41,9 @@ const otherApplications = [
 ];
 
 /** Original schematic illustration — not a stock photo — of a forklift with
- * a glowing lithium battery compartment, kept in the site's line-art style. */
-function ForkliftIllustration() {
-  return (
-    <svg viewBox="0 0 300 180" className="h-full w-full" aria-hidden="true">
-      <line x1="262" y1="15" x2="262" y2="140" stroke="rgba(73,104,162,0.5)" strokeWidth={3} />
-      <line x1="278" y1="15" x2="278" y2="140" stroke="rgba(73,104,162,0.5)" strokeWidth={3} />
-      <rect x="276" y="128" width="24" height="7" rx="2" fill="rgba(73,104,162,0.6)" />
-      <rect x="276" y="140" width="24" height="7" rx="2" fill="rgba(73,104,162,0.6)" />
-
-      <rect x="150" y="38" width="72" height="56" rx="8" fill="none" stroke="rgba(255,255,255,0.25)" strokeWidth={2} />
-      <line x1="160" y1="38" x2="160" y2="94" stroke="rgba(255,255,255,0.15)" strokeWidth={1.5} />
-      <line x1="212" y1="38" x2="212" y2="94" stroke="rgba(255,255,255,0.15)" strokeWidth={1.5} />
-
-      <rect x="40" y="92" width="222" height="46" rx="10" fill="rgba(22,50,105,0.4)" stroke="rgba(73,104,162,0.4)" strokeWidth={2} />
-
-      <rect x="68" y="100" width="92" height="30" rx="6" fill="rgba(73,104,162,0.18)" stroke="rgba(73,104,162,0.7)" strokeWidth={1.5} />
-      <motion.rect
-        x="68"
-        y="100"
-        width="92"
-        height="30"
-        rx="6"
-        fill="rgba(73,104,162,0.35)"
-        animate={{ opacity: [0.3, 0.8, 0.3] }}
-        transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <text x="114" y="119" textAnchor="middle" fontSize="11" fontFamily="monospace" fill="#dbe8ff" fontWeight={600}>
-        Li
-      </text>
-
-      <circle cx="78" cy="150" r="20" fill="#05070d" stroke="rgba(255,255,255,0.3)" strokeWidth={3} />
-      <circle cx="78" cy="150" r="7" fill="rgba(73,104,162,0.6)" />
-      <circle cx="222" cy="150" r="20" fill="#05070d" stroke="rgba(255,255,255,0.3)" strokeWidth={3} />
-      <circle cx="222" cy="150" r="7" fill="rgba(73,104,162,0.6)" />
-    </svg>
-  );
-}
-
+ * a glowing lithium battery compartment, kept in the site's line-art style.
+ * See components/motion/forklift-illustration.tsx for the shared component,
+ * also reused by Hero and the plomo-vs-litio toggle. */
 export function IndustrialSolutions() {
   const { openAssistant } = useAssistant();
 

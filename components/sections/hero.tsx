@@ -140,7 +140,7 @@ export function Hero() {
       </div>
 
       <motion.a
-        href="#industrial"
+        href="#trusted-by"
         aria-label="Desplázate hacia abajo"
         className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-foreground/40 lg:flex"
         animate={{ y: [0, 8, 0] }}

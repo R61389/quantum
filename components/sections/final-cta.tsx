@@ -24,7 +24,6 @@ export function FinalCTA() {
         aria-hidden="true"
       />
       <div className="absolute inset-0 bg-quantum-navy/85" aria-hidden="true" />
-      <div className="absolute inset-0 bg-aurora-mesh opacity-60" aria-hidden="true" />
       <MouseGlow size={640} color="rgba(0,191,255,0.25)" />
       <motion.div
         aria-hidden

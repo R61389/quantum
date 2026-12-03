@@ -124,10 +124,6 @@ export function QuoteBuilder() {
 
   return (
     <section id="cotizador" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
-      <div
-        aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_0%,rgba(0,212,255,0.14),transparent)]"
-      />
       <div className="container relative">
         <div className="mx-auto max-w-2xl text-center">
           <div className="flex justify-center">

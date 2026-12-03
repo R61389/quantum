@@ -67,10 +67,6 @@ function CoverageBadge() {
 export function CoverageMap() {
   return (
     <section id="soporte-bolivia" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
-      <div
-        aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_100%,rgba(0,212,255,0.14),transparent)]"
-      />
       <div className="container relative grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <div>
           <div className="flex">

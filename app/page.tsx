@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/sections/navbar";
 import { Hero } from "@/components/sections/hero";
+import { TrustedBy } from "@/components/sections/trusted-by";
 import { IndustrialSolutions } from "@/components/sections/industrial-solutions";
 import { QuoteBuilder } from "@/components/sections/quote-builder";
 import { ProductCatalog } from "@/components/sections/product-catalog";
@@ -25,6 +26,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <TrustedBy />
         <IndustrialSolutions />
         <QuoteBuilder />
         <ProductCatalog />

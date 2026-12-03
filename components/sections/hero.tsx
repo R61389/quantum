@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
+import Image from "next/image";
 import { ArrowRight, MessageCircle, ChevronDown, ShieldCheck, Cog, HeartHandshake } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -8,7 +9,6 @@ import { Badge } from "@/components/ui/badge";
 import { TextReveal } from "@/components/motion/text-reveal";
 import { MagneticButton } from "@/components/motion/magnetic-button";
 import { IsotopeCanvas } from "@/components/motion/isotope-canvas";
-import { ForkliftIllustration } from "@/components/motion/forklift-illustration";
 
 export function Hero() {
   return (
@@ -111,27 +111,30 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.94 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-          className="glass-strong relative hidden overflow-hidden rounded-3xl p-6 lg:block"
+          className="relative hidden overflow-hidden rounded-3xl border border-foreground/10 lg:block"
         >
-          {/* warehouse-cue shelving lines */}
-          <div
-            aria-hidden
-            className="absolute inset-0 opacity-30"
-            style={{
-              backgroundImage:
-                "repeating-linear-gradient(90deg, rgba(0,191,255,0.08) 0px, rgba(0,191,255,0.08) 1px, transparent 1px, transparent 42px)",
-            }}
+          <Image
+            src="/images/warehouse-aisle.jpg"
+            alt="Nave industrial con racks de almacenamiento, lista para equipos con energía de litio"
+            width={1400}
+            height={2100}
+            priority
+            className="h-[34rem] w-full object-cover"
           />
+          <div className="absolute inset-0 bg-gradient-to-t from-quantum-navy/95 via-quantum-navy/10 to-quantum-navy/30" />
           <div
             aria-hidden
-            className="absolute inset-x-8 bottom-10 h-16 rounded-full bg-quantum-cyan/20 blur-3xl"
+            className="absolute inset-x-8 bottom-24 h-16 rounded-full bg-quantum-cyan/20 blur-3xl"
           />
 
-          <p className="relative text-center text-xs font-medium uppercase tracking-[0.2em] text-quantum-cyan">
-            Energía Industrial en Marcha
-          </p>
-          <div className="relative mt-4">
-            <ForkliftIllustration interactive={false} />
+          <div className="absolute inset-x-0 bottom-0 p-7">
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-quantum-cyan">
+              Energía Industrial en Marcha
+            </p>
+            <p className="mt-2 max-w-[22rem] text-sm leading-relaxed text-white/80">
+              Baterías de litio diseñadas para la operación real de bodegas y
+              plantas industriales en Bolivia.
+            </p>
           </div>
         </motion.div>
       </div>

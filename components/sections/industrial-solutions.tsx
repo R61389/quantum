@@ -1,6 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "motion/react";
+import Image from "next/image";
 import {
   Boxes,
   BatteryCharging,
@@ -20,9 +22,15 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { TextReveal } from "@/components/motion/text-reveal";
 import { StaggerGroup, StaggerItem } from "@/components/motion/scroll-reveal";
-import { ForkliftIllustration } from "@/components/motion/forklift-illustration";
 import { useAssistant } from "@/components/assistant/context";
 import { buildWhatsAppLink } from "@/lib/assistant/whatsapp";
+
+type Technology = "litio" | "plomo";
+
+const CAPTION_BY_TECH: Record<Technology, string> = {
+  litio: "Más liviana, carga rápida, sin mantenimiento",
+  plomo: "Más pesada, carga lenta, mantenimiento periódico",
+};
 
 const forkliftBenefits = [
   { icon: Gauge, text: "Mayor disponibilidad operativa, sin cambios de batería a mitad de turno" },
@@ -40,12 +48,9 @@ const otherApplications = [
   { icon: SlidersHorizontal, title: "Aplicaciones Personalizadas", description: "Ingeniería a medida para necesidades fuera de catálogo estándar." },
 ];
 
-/** Original schematic illustration — not a stock photo — of a forklift with
- * a glowing lithium battery compartment, kept in the site's line-art style.
- * See components/motion/forklift-illustration.tsx for the shared component,
- * also reused by Hero and the plomo-vs-litio toggle. */
 export function IndustrialSolutions() {
   const { openAssistant } = useAssistant();
+  const [tech, setTech] = useState<Technology>("litio");
 
   return (
     <section id="industrial" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
@@ -108,7 +113,34 @@ export function IndustrialSolutions() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="mx-auto w-full max-w-md"
           >
-            <ForkliftIllustration />
+            <div className="relative overflow-hidden rounded-2xl border border-foreground/10">
+              <Image
+                src="/images/forklift-warehouse.jpg"
+                alt="Montacargas operando en bodega industrial"
+                width={1800}
+                height={1695}
+                className="aspect-[4/3] w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-quantum-navy/80 via-transparent to-transparent" />
+            </div>
+            <div className="mt-4 flex flex-col items-center gap-3">
+              <div className="inline-flex rounded-full border border-foreground/10 bg-foreground/[0.02] p-1">
+                {(["plomo", "litio"] as Technology[]).map((value) => (
+                  <button
+                    key={value}
+                    onClick={() => setTech(value)}
+                    className={`rounded-full px-4 py-1.5 text-xs font-medium transition-colors ${
+                      tech === value
+                        ? "bg-quantum-cyan/20 text-foreground"
+                        : "text-foreground/50 hover:text-foreground/80"
+                    }`}
+                  >
+                    {value === "litio" ? "Litio" : "Plomo-ácido"}
+                  </button>
+                ))}
+              </div>
+              <p className="text-center text-xs text-muted-foreground">{CAPTION_BY_TECH[tech]}</p>
+            </div>
           </motion.div>
         </div>
 

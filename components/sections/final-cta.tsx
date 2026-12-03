@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
+import Image from "next/image";
 import { ArrowRight, MessageCircle } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -14,8 +15,17 @@ export function FinalCTA() {
 
   return (
     <section id="contacto" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
-      <div className="absolute inset-0 bg-aurora-mesh" aria-hidden="true" />
-      <MouseGlow size={640} color="rgba(73,104,162,0.28)" />
+      <Image
+        src="/images/technician-warehouse.jpg"
+        alt="Técnico en una planta industrial"
+        fill
+        sizes="100vw"
+        className="object-cover object-[center_20%]"
+        aria-hidden="true"
+      />
+      <div className="absolute inset-0 bg-quantum-navy/85" aria-hidden="true" />
+      <div className="absolute inset-0 bg-aurora-mesh opacity-60" aria-hidden="true" />
+      <MouseGlow size={640} color="rgba(0,191,255,0.25)" />
       <motion.div
         aria-hidden
         className="absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-quantum-navy/10 blur-[120px]"

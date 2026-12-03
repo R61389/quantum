@@ -126,7 +126,7 @@ export function QuoteBuilder() {
     <section id="cotizador" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_0%,rgba(73,104,162,0.14),transparent)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_0%,rgba(0,212,255,0.14),transparent)]"
       />
       <div className="container relative">
         <div className="mx-auto max-w-2xl text-center">
@@ -151,7 +151,7 @@ export function QuoteBuilder() {
               {Array.from({ length: TOTAL_STEPS }).map((_, i) => (
                 <span
                   key={i}
-                  className={`h-1 flex-1 rounded-full ${i <= step ? "bg-quantum-navy-light" : "bg-foreground/10"}`}
+                  className={`h-1 flex-1 rounded-full ${i <= step ? "bg-quantum-cyan" : "bg-foreground/10"}`}
                 />
               ))}
             </div>
@@ -180,11 +180,11 @@ export function QuoteBuilder() {
                         }}
                         className={`flex flex-col items-center gap-2 rounded-xl border px-3 py-5 text-center text-sm transition-colors ${
                           state.aplicacion === value
-                            ? "border-quantum-navy-light/60 bg-quantum-navy-light/10 text-foreground"
+                            ? "border-quantum-cyan/60 bg-quantum-cyan/10 text-foreground"
                             : "border-foreground/10 bg-foreground/[0.02] text-foreground/85 hover:border-primary/40 hover:bg-foreground/[0.05]"
                         }`}
                       >
-                        <Icon className="h-5 w-5 text-quantum-navy-light" strokeWidth={1.75} />
+                        <Icon className="h-5 w-5 text-quantum-cyan" strokeWidth={1.75} />
                         {label}
                       </button>
                     ))}
@@ -201,7 +201,7 @@ export function QuoteBuilder() {
                     Si no lo sabes con exactitud, usa el dato que aparece en tu batería actual.
                   </p>
 
-                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
                     Voltaje (V)
                   </label>
                   <div className="mb-3 flex flex-wrap gap-2">
@@ -211,7 +211,7 @@ export function QuoteBuilder() {
                         onClick={() => patch({ voltaje: String(v) })}
                         className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors ${
                           state.voltaje === String(v)
-                            ? "border-quantum-navy-light/60 bg-quantum-navy-light/10 text-foreground"
+                            ? "border-quantum-cyan/60 bg-quantum-cyan/10 text-foreground"
                             : "border-foreground/10 text-foreground/70 hover:border-primary/40"
                         }`}
                       >
@@ -228,7 +228,7 @@ export function QuoteBuilder() {
                     className="mb-5 w-full rounded-xl border border-foreground/10 bg-foreground/[0.02] px-4 py-3 text-sm text-foreground outline-none focus:border-primary/50"
                   />
 
-                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
                     Capacidad requerida (Ah)
                   </label>
                   <input
@@ -247,7 +247,7 @@ export function QuoteBuilder() {
                   <p className="mb-4 text-sm font-medium text-foreground">
                     Dimensiones disponibles y tecnología
                   </p>
-                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
                     Dimensiones disponibles (opcional)
                   </label>
                   <input
@@ -258,7 +258,7 @@ export function QuoteBuilder() {
                     className="mb-5 w-full rounded-xl border border-foreground/10 bg-foreground/[0.02] px-4 py-3 text-sm text-foreground outline-none focus:border-primary/50"
                   />
 
-                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
                     Tipo de tecnología
                   </label>
                   <div className="grid grid-cols-3 gap-2">
@@ -268,7 +268,7 @@ export function QuoteBuilder() {
                         onClick={() => patch({ tecnologia: value })}
                         className={`rounded-xl border px-2 py-3 text-xs font-medium transition-colors ${
                           state.tecnologia === value
-                            ? "border-quantum-navy-light/60 bg-quantum-navy-light/10 text-foreground"
+                            ? "border-quantum-cyan/60 bg-quantum-cyan/10 text-foreground"
                             : "border-foreground/10 text-foreground/70 hover:border-primary/40"
                         }`}
                       >
@@ -284,7 +284,7 @@ export function QuoteBuilder() {
                   <p className="mb-4 text-sm font-medium text-foreground">
                     Cantidad y uso que le darás
                   </p>
-                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
                     Cantidad de baterías
                   </label>
                   <input
@@ -296,7 +296,7 @@ export function QuoteBuilder() {
                     className="mb-5 w-full rounded-xl border border-foreground/10 bg-foreground/[0.02] px-4 py-3 text-sm text-foreground outline-none focus:border-primary/50"
                   />
 
-                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+                  <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
                     ¿Qué uso le darás? (opcional)
                   </label>
                   <textarea
@@ -353,7 +353,7 @@ export function QuoteBuilder() {
                       onClick={() => fileInputRef.current?.click()}
                       className="flex w-full flex-col items-center gap-2 rounded-xl border border-dashed border-foreground/15 bg-foreground/[0.02] px-4 py-8 text-sm text-foreground/70 transition-colors hover:border-primary/40"
                     >
-                      <Camera className="h-5 w-5 text-quantum-navy-light" />
+                      <Camera className="h-5 w-5 text-quantum-cyan" />
                       Seleccionar foto
                     </button>
                   )}
@@ -399,7 +399,7 @@ export function QuoteBuilder() {
                     </div>
                   </div>
 
-                  <p className="mt-5 text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+                  <p className="mt-5 text-xs font-medium uppercase tracking-wide text-quantum-cyan">
                     Alternativas compatibles
                   </p>
                   {result.closestVoltageUsed && (
@@ -441,8 +441,8 @@ export function QuoteBuilder() {
                     </div>
                   )}
 
-                  <div className="mt-5 flex items-start gap-3 rounded-xl border border-quantum-navy-light/20 bg-quantum-navy-light/[0.06] p-4">
-                    <TrendingUp className="mt-0.5 h-4 w-4 shrink-0 text-quantum-navy-light" />
+                  <div className="mt-5 flex items-start gap-3 rounded-xl border border-quantum-cyan/20 bg-quantum-cyan/[0.06] p-4">
+                    <TrendingUp className="mt-0.5 h-4 w-4 shrink-0 text-quantum-cyan" />
                     <p className="text-xs leading-relaxed text-muted-foreground">
                       El precio final depende de disponibilidad, BMS y configuración
                       exacta — por eso no mostramos un precio estimado aquí. Un

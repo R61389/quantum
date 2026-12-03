@@ -7,7 +7,7 @@ import { SYMPTOMS, getSymptom, type DiagnosticResult } from "@/lib/assistant/dia
 import { useAssistant } from "../context";
 
 const SEVERITY_STYLES: Record<DiagnosticResult["severity"], string> = {
-  baja: "border-quantum-navy-light/30 bg-quantum-navy-light/10 text-quantum-navy-light",
+  baja: "border-quantum-cyan/30 bg-quantum-cyan/10 text-quantum-cyan",
   media: "border-amber-400/30 bg-amber-400/10 text-amber-400",
   alta: "border-red-400/30 bg-red-400/10 text-red-400",
 };
@@ -118,7 +118,7 @@ export function DiagnosticsView() {
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{result.explanation}</p>
 
         <div className="mt-4 rounded-xl border border-foreground/10 bg-foreground/[0.02] p-4">
-          <p className="text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+          <p className="text-xs font-medium uppercase tracking-wide text-quantum-cyan">
             Acción recomendada
           </p>
           <p className="mt-1.5 text-sm text-foreground/85">{result.recommendedAction}</p>
@@ -139,7 +139,7 @@ export function DiagnosticsView() {
         <div className="mt-5 flex flex-col gap-2">
           <button
             onClick={saveAndContinue}
-            className="rounded-full bg-[linear-gradient(90deg,#00205B,#4968A2)] px-5 py-3 text-sm font-medium text-white"
+            className="rounded-full bg-[linear-gradient(90deg,#00205B,#00D4FF)] px-5 py-3 text-sm font-medium text-white"
           >
             Continuar y hablar con un ingeniero
           </button>

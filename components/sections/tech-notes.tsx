@@ -58,14 +58,14 @@ export function TechNotes() {
           <span>×</span>
           <span className="rounded-md border border-foreground/10 bg-foreground/[0.02] px-2.5 py-1 font-mono">A</span>
           <span>=</span>
-          <span className="rounded-md border border-quantum-navy-light/30 bg-quantum-navy-light/[0.06] px-2.5 py-1 font-mono text-quantum-navy-light">W</span>
+          <span className="rounded-md border border-quantum-cyan/30 bg-quantum-cyan/[0.06] px-2.5 py-1 font-mono text-quantum-cyan">W</span>
         </div>
 
         <div className="mx-auto mt-8 grid max-w-4xl gap-3 sm:grid-cols-2">
           {notes.map(({ icon: Icon, title, text }) => (
             <div key={title} className="rounded-xl border border-foreground/10 bg-foreground/[0.015] p-4">
               <div className="flex items-start gap-2.5">
-                <Icon className="mt-0.5 h-4 w-4 shrink-0 text-quantum-navy-light/70" strokeWidth={1.75} />
+                <Icon className="mt-0.5 h-4 w-4 shrink-0 text-quantum-cyan/70" strokeWidth={1.75} />
                 <div>
                   <h3 className="text-xs font-semibold text-foreground">{title}</h3>
                   <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{text}</p>

@@ -38,7 +38,7 @@ export function Hero() {
             transition={{ duration: 0.6 }}
           >
             <Badge>
-              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-quantum-navy-light" />
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-quantum-cyan" />
               Soluciones Energéticas Industriales · Bolivia
             </Badge>
           </motion.div>
@@ -140,7 +140,7 @@ export function Hero() {
       </div>
 
       <motion.a
-        href="#trusted-by"
+        href="#industrial"
         aria-label="Desplázate hacia abajo"
         className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-foreground/40 lg:flex"
         animate={{ y: [0, 8, 0] }}

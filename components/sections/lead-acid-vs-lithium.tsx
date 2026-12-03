@@ -25,7 +25,7 @@ const rows: { factor: string; plomo: string; litio: string; advantage: Advantage
 const advantageStyle: Record<Advantage, string> = {
   plomo: "bg-amber-400/10 text-amber-400",
   litio: "bg-emerald-400/10 text-emerald-400",
-  depende: "bg-quantum-navy-light/10 text-quantum-navy-light",
+  depende: "bg-quantum-cyan/10 text-quantum-cyan",
 };
 
 const advantageLabel: Record<Advantage, string> = {
@@ -62,7 +62,7 @@ function TcoCalculator() {
   return (
     <div className="glass-strong mx-auto mt-16 max-w-3xl rounded-3xl p-6 sm:p-10">
       <div className="flex items-center gap-2">
-        <Calculator className="h-4 w-4 text-quantum-navy-light" />
+        <Calculator className="h-4 w-4 text-quantum-cyan" />
         <h3 className="text-sm font-semibold uppercase tracking-wide text-foreground">
           Calculadora de costo total de propiedad
         </h3>
@@ -74,7 +74,7 @@ function TcoCalculator() {
       </p>
 
       <div className="mt-6">
-        <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+        <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
           Horizonte de análisis: {years} años
         </label>
         <input
@@ -83,7 +83,7 @@ function TcoCalculator() {
           max={15}
           value={years}
           onChange={(e) => setYears(Number(e.target.value))}
-          className="w-full accent-[#4968A2]"
+          className="w-full accent-[#00D4FF]"
         />
       </div>
 
@@ -116,8 +116,8 @@ function TcoCalculator() {
           />
         </div>
 
-        <div className="rounded-xl border border-quantum-navy-light/30 bg-quantum-navy-light/[0.06] p-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-quantum-navy-light">Litio LiFePO4</p>
+        <div className="rounded-xl border border-quantum-cyan/30 bg-quantum-cyan/[0.06] p-4">
+          <p className="text-xs font-semibold uppercase tracking-wide text-quantum-cyan">Litio LiFePO4</p>
           <label className="mb-1 mt-3 block text-[0.65rem] text-muted-foreground">Precio por unidad (Bs)</label>
           <input
             type="number"
@@ -162,9 +162,9 @@ function TcoCalculator() {
               </p>
             </div>
           </div>
-          <div className="flex items-center justify-between rounded-xl border border-quantum-navy-light/30 bg-quantum-navy-light/[0.06] p-4">
+          <div className="flex items-center justify-between rounded-xl border border-quantum-cyan/30 bg-quantum-cyan/[0.06] p-4">
             <div>
-              <p className="text-xs text-quantum-navy-light">Costo total · Litio ({litioReplacements}x reemplazo{litioReplacements > 1 ? "s" : ""})</p>
+              <p className="text-xs text-quantum-cyan">Costo total · Litio ({litioReplacements}x reemplazo{litioReplacements > 1 ? "s" : ""})</p>
               <p className="mt-1 font-mono text-lg font-semibold text-foreground">
                 Bs {Math.round(litioTotal).toLocaleString("es-BO")}
               </p>
@@ -227,7 +227,7 @@ export function LeadAcidVsLithium() {
                 {row.plomo}
               </span>
               <span className="flex items-start gap-1.5 text-muted-foreground">
-                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-quantum-navy-light" />
+                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-quantum-cyan" />
                 {row.litio}
               </span>
               <span>

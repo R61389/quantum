@@ -39,7 +39,7 @@ export function Process() {
             viewport={{ once: true, margin: "-20%" }}
             transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
             style={{ transformOrigin: "top left" }}
-            className="absolute left-6 top-0 hidden h-full w-px bg-gradient-to-b from-quantum-navy via-quantum-navy-light to-quantum-navy-mid lg:left-0 lg:right-0 lg:top-6 lg:h-px lg:w-full lg:bg-gradient-to-r"
+            className="absolute left-6 top-0 hidden h-full w-px bg-gradient-to-b from-quantum-navy via-quantum-cyan to-quantum-navy-mid lg:left-0 lg:right-0 lg:top-6 lg:h-px lg:w-full lg:bg-gradient-to-r"
           />
 
           <div className="grid gap-10 lg:grid-cols-6 lg:gap-6">
@@ -52,11 +52,11 @@ export function Process() {
                 transition={{ duration: 0.6, delay: i * 0.12, ease: [0.16, 1, 0.3, 1] }}
                 className="relative flex gap-5 lg:flex-col lg:gap-4"
               >
-                <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-quantum-navy-light/50 bg-background text-quantum-navy-light shadow-[0_0_20px_-4px_rgba(73,104,162,0.55)]">
+                <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-quantum-cyan/50 bg-background text-quantum-cyan shadow-[0_0_20px_-4px_rgba(0,212,255,0.55)]">
                   <Icon className="h-5 w-5" strokeWidth={1.75} />
                 </div>
                 <div>
-                  <span className="font-mono text-xs text-quantum-navy-light">
+                  <span className="font-mono text-xs text-quantum-cyan">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <h3 className="mt-1 text-base font-semibold text-foreground">{title}</h3>

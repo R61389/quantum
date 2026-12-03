@@ -45,7 +45,7 @@
   }
 
   ::selection {
-    background: rgba(73, 104, 162, 0.4);
+    background: rgba(0, 212, 255, 0.4);
     color: #fff;
   }
 
@@ -56,7 +56,7 @@
     background: #05070d;
   }
   ::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, #4968a2, #163269);
+    background: linear-gradient(180deg, #00d4ff, #163269);
     border-radius: 999px;
   }
 
@@ -78,7 +78,7 @@
   }
 
   .gradient-text {
-    @apply bg-clip-text text-transparent bg-[linear-gradient(90deg,#163269_0%,#4968A2_50%,#163269_100%)];
+    @apply bg-clip-text text-transparent bg-[linear-gradient(90deg,#163269_0%,#00D4FF_50%,#163269_100%)];
   }
 
   .glass {
@@ -97,7 +97,7 @@
   }
 
   .glow-blue {
-    box-shadow: 0 0 40px -6px rgba(73, 104, 162, 0.55);
+    box-shadow: 0 0 40px -6px rgba(0, 212, 255, 0.55);
   }
 
   .glow-green {
@@ -109,7 +109,7 @@
   }
 
   .energy-text {
-    @apply bg-clip-text text-transparent bg-[linear-gradient(90deg,#4968A2_0%,#00BFFF_50%,#00D4FF_100%)];
+    @apply bg-clip-text text-transparent bg-[linear-gradient(90deg,#00D4FF_0%,#00BFFF_50%,#00D4FF_100%)];
   }
 
   .grid-bg {

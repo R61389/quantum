@@ -43,9 +43,9 @@ export function MenuView() {
 
       <button
         onClick={() => setMode("comercial")}
-        className="group relative mt-5 w-full overflow-hidden rounded-2xl border border-quantum-navy-light/30 bg-gradient-to-br from-quantum-navy/40 to-quantum-navy-light/10 p-5 text-left transition-colors hover:border-quantum-navy-light/50"
+        className="group relative mt-5 w-full overflow-hidden rounded-2xl border border-quantum-cyan/30 bg-gradient-to-br from-quantum-navy/40 to-quantum-cyan/10 p-5 text-left transition-colors hover:border-quantum-cyan/50"
       >
-        <div className="flex items-center gap-2 text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+        <div className="flex items-center gap-2 text-xs font-medium uppercase tracking-wide text-quantum-cyan">
           <Sparkles className="h-3.5 w-3.5" />
           Recomendado
         </div>
@@ -54,7 +54,7 @@ export function MenuView() {
           3 preguntas rápidas para conectarte con el asesor adecuado y
           agilizar tu cotización.
         </p>
-        <div className="mt-3 inline-flex items-center gap-1.5 text-xs font-medium text-quantum-navy-light">
+        <div className="mt-3 inline-flex items-center gap-1.5 text-xs font-medium text-quantum-cyan">
           Empezar
           <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
         </div>
@@ -66,7 +66,7 @@ export function MenuView() {
           onClick={closeAssistant}
           className="group flex items-start gap-3 rounded-2xl border border-foreground/10 bg-foreground/[0.02] p-4 text-left transition-colors hover:border-primary/40 hover:bg-foreground/[0.04]"
         >
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-foreground/10 bg-muted text-quantum-navy-light">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-foreground/10 bg-muted text-quantum-cyan">
             <FileSliders className="h-5 w-5" strokeWidth={1.75} />
           </span>
           <span>
@@ -82,7 +82,7 @@ export function MenuView() {
             onClick={() => setMode(mode)}
             className="group flex items-start gap-3 rounded-2xl border border-foreground/10 bg-foreground/[0.02] p-4 text-left transition-colors hover:border-primary/40 hover:bg-foreground/[0.04]"
           >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-foreground/10 bg-muted text-quantum-navy-light">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-foreground/10 bg-muted text-quantum-cyan">
               <Icon className="h-5 w-5" strokeWidth={1.75} />
             </span>
             <span>

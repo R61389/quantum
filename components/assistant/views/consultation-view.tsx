@@ -36,7 +36,7 @@ const PROBLEMAS: ProblemaActual[] = [
 ];
 
 const TIER_STYLES = {
-  tibio: "border-quantum-navy-light/30 bg-quantum-navy-light/10 text-quantum-navy-light",
+  tibio: "border-quantum-cyan/30 bg-quantum-cyan/10 text-quantum-cyan",
   caliente: "border-amber-400/30 bg-amber-400/10 text-amber-400",
   prioritario: "border-emerald-400/30 bg-emerald-400/10 text-emerald-400",
 };
@@ -124,14 +124,14 @@ export function ConsultationView() {
             onClick={() => selectSegmento("particular")}
             className="flex flex-col items-center gap-2 rounded-xl border border-foreground/10 bg-foreground/[0.02] px-3 py-5 text-center text-sm text-foreground/85 transition-colors hover:border-primary/40 hover:bg-foreground/[0.05]"
           >
-            <User className="h-5 w-5 text-quantum-navy-light" strokeWidth={1.75} />
+            <User className="h-5 w-5 text-quantum-cyan" strokeWidth={1.75} />
             Particular
           </button>
           <button
             onClick={() => selectSegmento("empresa")}
             className="flex flex-col items-center gap-2 rounded-xl border border-foreground/10 bg-foreground/[0.02] px-3 py-5 text-center text-sm text-foreground/85 transition-colors hover:border-primary/40 hover:bg-foreground/[0.05]"
           >
-            <Building2 className="h-5 w-5 text-quantum-navy-light" strokeWidth={1.75} />
+            <Building2 className="h-5 w-5 text-quantum-cyan" strokeWidth={1.75} />
             Empresa
           </button>
         </div>
@@ -151,7 +151,7 @@ export function ConsultationView() {
               onClick={() => selectAplicacion(value)}
               className="flex flex-col items-center gap-2 rounded-xl border border-foreground/10 bg-foreground/[0.02] px-3 py-5 text-center text-sm text-foreground/85 transition-colors hover:border-primary/40 hover:bg-foreground/[0.05]"
             >
-              <Icon className="h-5 w-5 text-quantum-navy-light" strokeWidth={1.75} />
+              <Icon className="h-5 w-5 text-quantum-cyan" strokeWidth={1.75} />
               {label}
             </button>
           ))}
@@ -274,7 +274,7 @@ export function ConsultationView() {
         <div className="mt-5 flex flex-col gap-2">
           <button
             onClick={() => setMode("resumen")}
-            className="rounded-full bg-[linear-gradient(90deg,#163269,#4968A2)] px-5 py-3 text-sm font-medium text-white"
+            className="rounded-full bg-[linear-gradient(90deg,#163269,#00D4FF)] px-5 py-3 text-sm font-medium text-white"
           >
             Continuar por WhatsApp
           </button>

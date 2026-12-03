@@ -9,15 +9,11 @@ import { NeedHelper } from "@/components/sections/need-helper";
 import { CoverageMap } from "@/components/sections/coverage-map";
 import { LifetimePartner } from "@/components/sections/lifetime-partner";
 import { LifecycleRecycling } from "@/components/sections/lifecycle-recycling";
-import { TrustedBy } from "@/components/sections/trusted-by";
 import { Solutions } from "@/components/sections/solutions";
 import { TechComparison } from "@/components/sections/tech-comparison";
 import { EngineeringLab } from "@/components/sections/engineering-lab";
 import { BmsSystem } from "@/components/sections/bms-system";
-import { CaseStudies } from "@/components/sections/case-studies";
 import { Process } from "@/components/sections/process";
-import { Stats } from "@/components/sections/stats";
-import { Testimonials } from "@/components/sections/testimonials";
 import { TechNotes } from "@/components/sections/tech-notes";
 import { FAQ } from "@/components/sections/faq";
 import { FinalCTA } from "@/components/sections/final-cta";
@@ -38,15 +34,11 @@ export default function Home() {
         <CoverageMap />
         <LifetimePartner />
         <LifecycleRecycling />
-        <TrustedBy />
         <Solutions />
         <TechComparison />
         <EngineeringLab />
         <BmsSystem />
-        <CaseStudies />
         <Process />
-        <Stats />
-        <Testimonials />
         <TechNotes />
         <FAQ />
         <FinalCTA />

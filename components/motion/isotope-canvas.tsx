@@ -5,8 +5,8 @@ import { useEffect, useRef } from "react";
 const PARTICLE_COUNT = 14;
 const BASE_COLOR = "5, 7, 13"; // matches --background
 const PALETTE = [
-  "115, 143, 201", // quantum-navy-light, lifted
-  "73, 104, 162", // quantum-navy-light
+  "100, 220, 255", // quantum-cyan, lifted
+  "0, 212, 255", // quantum-cyan
   "22, 50, 105", // quantum-navy-mid
   "219, 232, 255", // near-white glass highlight
 ];

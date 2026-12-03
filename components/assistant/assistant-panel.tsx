@@ -45,14 +45,14 @@ export function AssistantPanel() {
                 <ArrowLeft className="h-4 w-4" />
               </button>
             ) : (
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[linear-gradient(135deg,#00205B,#4968A2)]">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[linear-gradient(135deg,#00205B,#00D4FF)]">
                 <Zap className="h-4 w-4 text-white" strokeWidth={2.5} />
               </span>
             )}
             <div className="min-w-0 flex-1">
               <p className="truncate text-sm font-semibold text-foreground">{TITLES[mode]}</p>
-              <p className="flex items-center gap-1.5 text-[0.65rem] text-quantum-navy-light">
-                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-quantum-navy-light" />
+              <p className="flex items-center gap-1.5 text-[0.65rem] text-quantum-cyan">
+                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-quantum-cyan" />
                 Quantum Assistant · Asesor Comercial
               </p>
             </div>

@@ -40,7 +40,7 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <a href="#top" className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[linear-gradient(135deg,#00205B,#4968A2)]">
+              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[linear-gradient(135deg,#00205B,#00D4FF)]">
                 <Zap className="h-5 w-5 text-white" strokeWidth={2.5} />
               </span>
               <span className="text-sm font-semibold tracking-tight text-foreground">
@@ -88,19 +88,19 @@ export function Footer() {
             <h3 className="text-sm font-semibold text-foreground">Contacto</h3>
             <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
               <li className="flex items-center gap-2.5">
-                <Mail className="h-4 w-4 shrink-0 text-quantum-navy-light" />
+                <Mail className="h-4 w-4 shrink-0 text-quantum-cyan" />
                 <a href={`mailto:${contact.email}`} className="hover:text-foreground">
                   {contact.email}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-quantum-navy-light" />
+                <Phone className="h-4 w-4 shrink-0 text-quantum-cyan" />
                 <a href={`tel:${contact.phone.replace(/\s+/g, "")}`} className="hover:text-foreground">
                   {contact.phone}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <MapPin className="h-4 w-4 shrink-0 text-quantum-navy-light" />
+                <MapPin className="h-4 w-4 shrink-0 text-quantum-cyan" />
                 {contact.location}
               </li>
             </ul>

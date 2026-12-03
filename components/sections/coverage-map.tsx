@@ -33,14 +33,14 @@ function CoverageBadge() {
       {[0, 1, 2].map((ring) => (
         <motion.span
           key={ring}
-          className="absolute rounded-full border border-quantum-navy-light/30"
+          className="absolute rounded-full border border-quantum-cyan/30"
           style={{ inset: ring * 36 }}
           animate={{ opacity: [0.15, 0.5, 0.15], scale: [0.98, 1.02, 0.98] }}
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: ring * 0.5 }}
         />
       ))}
       <div className="glass-strong relative flex h-32 w-32 flex-col items-center justify-center rounded-full">
-        <MapPin className="h-6 w-6 text-quantum-navy-light" />
+        <MapPin className="h-6 w-6 text-quantum-cyan" />
         <span className="mt-1.5 text-xs font-semibold uppercase tracking-[0.15em] text-foreground">
           Bolivia
         </span>
@@ -53,7 +53,7 @@ function CoverageBadge() {
         return (
           <motion.span
             key={i}
-            className="absolute h-1.5 w-1.5 rounded-full bg-quantum-navy-light"
+            className="absolute h-1.5 w-1.5 rounded-full bg-quantum-cyan"
             style={{ left: `calc(50% + ${x}px)`, top: `calc(50% + ${y}px)` }}
             animate={{ opacity: [0.3, 1, 0.3] }}
             transition={{ duration: 2.5, repeat: Infinity, delay: i * 0.2, ease: "easeInOut" }}
@@ -69,7 +69,7 @@ export function CoverageMap() {
     <section id="soporte-bolivia" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_100%,rgba(73,104,162,0.14),transparent)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_100%,rgba(0,212,255,0.14),transparent)]"
       />
       <div className="container relative grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <div>
@@ -91,7 +91,7 @@ export function CoverageMap() {
             {coveragePoints.map(({ icon: Icon, label }) => (
               <StaggerItem key={label}>
                 <div className="flex items-center gap-2.5 rounded-xl border border-foreground/10 bg-foreground/[0.02] px-3 py-3">
-                  <Icon className="h-4 w-4 shrink-0 text-quantum-navy-light" strokeWidth={1.75} />
+                  <Icon className="h-4 w-4 shrink-0 text-quantum-cyan" strokeWidth={1.75} />
                   <span className="text-xs font-medium text-foreground/85">{label}</span>
                 </div>
               </StaggerItem>

@@ -72,8 +72,8 @@ export function NeedHelper() {
         </div>
 
         <ScrollReveal className="glass-strong relative mx-auto mt-12 max-w-2xl rounded-3xl p-6 sm:p-10">
-          <div className="mb-5 flex items-start gap-3 rounded-xl border border-quantum-navy-light/20 bg-quantum-navy-light/[0.06] p-4">
-            <Lightbulb className="mt-0.5 h-4 w-4 shrink-0 text-quantum-navy-light" />
+          <div className="mb-5 flex items-start gap-3 rounded-xl border border-quantum-cyan/20 bg-quantum-cyan/[0.06] p-4">
+            <Lightbulb className="mt-0.5 h-4 w-4 shrink-0 text-quantum-cyan" />
             <p className="text-xs leading-relaxed text-muted-foreground">
               Escribe con tus propias palabras — no hace falta que sepas
               voltajes ni amperios. Mientras más nos cuentes, mejor te
@@ -81,7 +81,7 @@ export function NeedHelper() {
             </p>
           </div>
 
-          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
             ¿Qué necesitas?
           </label>
           <textarea
@@ -92,7 +92,7 @@ export function NeedHelper() {
             className="mb-5 w-full resize-none rounded-xl border border-foreground/10 bg-foreground/[0.02] px-4 py-3 text-sm text-foreground outline-none focus:border-primary/50"
           />
 
-          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
             ¿Qué equipo o aplicación es?
           </label>
           <div className="mb-5 flex flex-wrap gap-2">
@@ -102,7 +102,7 @@ export function NeedHelper() {
                 onClick={() => setEquipo(option)}
                 className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors ${
                   equipo === option
-                    ? "border-quantum-navy-light/60 bg-quantum-navy-light/10 text-foreground"
+                    ? "border-quantum-cyan/60 bg-quantum-cyan/10 text-foreground"
                     : "border-foreground/10 text-foreground/70 hover:border-primary/40"
                 }`}
               >
@@ -111,11 +111,11 @@ export function NeedHelper() {
             ))}
           </div>
 
-          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
             Ubicación
           </label>
           <div className="mb-5 flex items-center gap-2 rounded-xl border border-foreground/10 bg-foreground/[0.02] px-4 py-3">
-            <MapPin className="h-4 w-4 shrink-0 text-quantum-navy-light" />
+            <MapPin className="h-4 w-4 shrink-0 text-quantum-cyan" />
             <input
               type="text"
               placeholder="Ciudad o departamento"
@@ -125,7 +125,7 @@ export function NeedHelper() {
             />
           </div>
 
-          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
             Especificaciones que conozcas (opcional)
           </label>
           <textarea
@@ -136,7 +136,7 @@ export function NeedHelper() {
             className="mb-5 w-full resize-none rounded-xl border border-foreground/10 bg-foreground/[0.02] px-4 py-3 text-sm text-foreground outline-none focus:border-primary/50"
           />
 
-          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+          <label className="mb-2 block text-xs font-medium uppercase tracking-wide text-quantum-cyan">
             Fotografía (opcional)
           </label>
           <input ref={fileInputRef} type="file" accept="image/*" onChange={handlePhoto} className="hidden" />
@@ -164,7 +164,7 @@ export function NeedHelper() {
               onClick={() => fileInputRef.current?.click()}
               className="mb-6 flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-foreground/15 bg-foreground/[0.02] px-4 py-5 text-sm text-foreground/70 transition-colors hover:border-primary/40"
             >
-              <Camera className="h-4 w-4 text-quantum-navy-light" />
+              <Camera className="h-4 w-4 text-quantum-cyan" />
               Adjuntar fotografía
             </button>
           )}

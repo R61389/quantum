@@ -87,7 +87,7 @@ function SuggestedProduct({ voltaje, requiredAh }: { voltaje: number; requiredAh
   }
   return (
     <div className="mt-3 border-t border-foreground/10 pt-3">
-      <p className="text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+      <p className="text-xs font-medium uppercase tracking-wide text-quantum-cyan">
         Modelo Quantum recomendado
       </p>
       <p className="mt-1 text-sm font-semibold text-foreground">{suggestion.product.modelo}</p>
@@ -164,13 +164,13 @@ export function CalculatorsView() {
           </div>
           <ResultCard>
             <p className="text-xs text-foreground/50">Energía total</p>
-            <p className="mt-1 font-mono text-2xl font-bold text-quantum-navy-light">
+            <p className="mt-1 font-mono text-2xl font-bold text-quantum-cyan">
               {wh1.toLocaleString("es-BO")} Wh
             </p>
           </ResultCard>
           <button
             onClick={() => saveAndContinue(`${v1}V × ${ah1}Ah = ${wh1.toLocaleString("es-BO")} Wh`, "Ah → Wh")}
-            className="mt-4 w-full rounded-full bg-[linear-gradient(90deg,#00205B,#4968A2)] px-5 py-3 text-sm font-medium text-white"
+            className="mt-4 w-full rounded-full bg-[linear-gradient(90deg,#00205B,#00D4FF)] px-5 py-3 text-sm font-medium text-white"
           >
             Enviar este cálculo a un ingeniero
           </button>
@@ -188,7 +188,7 @@ export function CalculatorsView() {
           </div>
           <ResultCard>
             <p className="text-xs text-foreground/50">Autonomía estimada</p>
-            <p className="mt-1 font-mono text-2xl font-bold text-quantum-navy-light">
+            <p className="mt-1 font-mono text-2xl font-bold text-quantum-cyan">
               {hours2.toFixed(1)} horas
             </p>
             <p className="mt-1 text-[0.7rem] text-foreground/40">
@@ -202,7 +202,7 @@ export function CalculatorsView() {
                 "Autonomía"
               )
             }
-            className="mt-4 w-full rounded-full bg-[linear-gradient(90deg,#00205B,#4968A2)] px-5 py-3 text-sm font-medium text-white"
+            className="mt-4 w-full rounded-full bg-[linear-gradient(90deg,#00205B,#00D4FF)] px-5 py-3 text-sm font-medium text-white"
           >
             Enviar este cálculo a un ingeniero
           </button>
@@ -218,7 +218,7 @@ export function CalculatorsView() {
           </div>
           <ResultCard>
             <p className="text-xs text-foreground/50">Capacidad mínima recomendada</p>
-            <p className="mt-1 font-mono text-2xl font-bold text-quantum-navy-light">
+            <p className="mt-1 font-mono text-2xl font-bold text-quantum-cyan">
               {Math.round(solarResult.requiredAh).toLocaleString("es-BO")} Ah
             </p>
             <p className="text-xs text-foreground/40">
@@ -233,7 +233,7 @@ export function CalculatorsView() {
                 "Solar"
               )
             }
-            className="mt-4 w-full rounded-full bg-[linear-gradient(90deg,#00205B,#4968A2)] px-5 py-3 text-sm font-medium text-white"
+            className="mt-4 w-full rounded-full bg-[linear-gradient(90deg,#00205B,#00D4FF)] px-5 py-3 text-sm font-medium text-white"
           >
             Enviar este cálculo a un ingeniero
           </button>
@@ -249,7 +249,7 @@ export function CalculatorsView() {
           </div>
           <ResultCard>
             <p className="text-xs text-foreground/50">Capacidad requerida</p>
-            <p className="mt-1 font-mono text-2xl font-bold text-quantum-navy-light">
+            <p className="mt-1 font-mono text-2xl font-bold text-quantum-cyan">
               {Math.round(upsResult.requiredAh).toLocaleString("es-BO")} Ah
             </p>
             <p className="text-xs text-foreground/40">
@@ -264,7 +264,7 @@ export function CalculatorsView() {
                 "UPS"
               )
             }
-            className="mt-4 w-full rounded-full bg-[linear-gradient(90deg,#00205B,#4968A2)] px-5 py-3 text-sm font-medium text-white"
+            className="mt-4 w-full rounded-full bg-[linear-gradient(90deg,#00205B,#00D4FF)] px-5 py-3 text-sm font-medium text-white"
           >
             Enviar este cálculo a un ingeniero
           </button>

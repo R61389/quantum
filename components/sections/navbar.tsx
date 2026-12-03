@@ -49,7 +49,7 @@ const navGroups: NavGroup[] = [
     items: [
       { label: "Evaluación de Flota", href: "#evaluacion-flota" },
       { label: "Reciclaje", href: "#reciclaje" },
-      { label: "Casos de Éxito", href: "#casos-de-exito" },
+      { label: "Nuestro Proceso", href: "#proceso" },
     ],
   },
   { label: "Contacto", href: "#contacto" },

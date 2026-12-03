@@ -19,7 +19,7 @@ export function WhatsAppFloatButton() {
             exit={{ opacity: 0, x: 16, transition: { duration: 0.25, delay: 0 } }}
             className="glass-strong hidden max-w-[220px] items-center gap-2 rounded-2xl px-4 py-3 text-xs text-foreground/80 shadow-xl sm:flex"
           >
-            <Sparkles className="h-4 w-4 shrink-0 text-quantum-navy-light" />
+            <Sparkles className="h-4 w-4 shrink-0 text-quantum-cyan" />
             Cuéntanos qué necesitas — te conectamos con tu solución
           </motion.div>
         )}

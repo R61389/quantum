@@ -51,7 +51,7 @@ function AnimatedBar({ label, value, note }: { label: string; value: number; not
     <div>
       <div className="mb-2 flex items-baseline justify-between">
         <span className="text-sm font-medium text-foreground">{label}</span>
-        <span className="font-mono text-sm text-quantum-navy-light">{value}</span>
+        <span className="font-mono text-sm text-quantum-cyan">{value}</span>
       </div>
       <div className="h-2 w-full overflow-hidden rounded-full bg-foreground/[0.06]">
         <motion.div
@@ -59,7 +59,7 @@ function AnimatedBar({ label, value, note }: { label: string; value: number; not
           whileInView={{ width: `${value}%` }}
           viewport={{ once: true }}
           transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
-          className="h-full rounded-full bg-[linear-gradient(90deg,#00205B,#4968A2)]"
+          className="h-full rounded-full bg-[linear-gradient(90deg,#00205B,#00D4FF)]"
         />
       </div>
       <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{note}</p>
@@ -98,7 +98,7 @@ export function TechComparison() {
                     {active === key && (
                       <motion.span
                         layoutId="chemistry-pill"
-                        className="absolute inset-0 rounded-full bg-[linear-gradient(90deg,#00205B,#4968A2)]"
+                        className="absolute inset-0 rounded-full bg-[linear-gradient(90deg,#00205B,#00D4FF)]"
                         transition={{ type: "spring", stiffness: 350, damping: 30 }}
                       />
                     )}
@@ -116,7 +116,7 @@ export function TechComparison() {
                       <h3 className="text-xl font-semibold text-foreground">{profile.name}</h3>
                       <p className="mt-1 text-sm text-muted-foreground">{profile.tagline}</p>
                     </div>
-                    <div className="flex items-center gap-2 text-xs text-quantum-navy-light">
+                    <div className="flex items-center gap-2 text-xs text-quantum-cyan">
                       <ShieldCheck className="h-4 w-4" />
                       {active === "lifepo4" ? "Recomendado para uso industrial" : "Ideal para alta densidad"}
                     </div>
@@ -129,7 +129,7 @@ export function TechComparison() {
                   </div>
 
                   <div className="mt-8 flex items-start gap-3 rounded-xl border border-foreground/10 bg-foreground/[0.02] p-4">
-                    <Gauge className="mt-0.5 h-4 w-4 shrink-0 text-quantum-navy-light" />
+                    <Gauge className="mt-0.5 h-4 w-4 shrink-0 text-quantum-cyan" />
                     <div>
                       <p className="text-sm font-medium text-foreground">Aplicaciones recomendadas</p>
                       <p className="mt-1 text-sm text-muted-foreground">{profile.applications}</p>

@@ -70,7 +70,7 @@ export function LifetimePartner() {
     <section id="garantia" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_0%,rgba(73,104,162,0.16),transparent)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_0%,rgba(0,212,255,0.16),transparent)]"
       />
       <div className="container relative">
         <div className="mx-auto max-w-2xl text-center">
@@ -91,7 +91,7 @@ export function LifetimePartner() {
           transition={{ duration: 0.7 }}
           className="glass-strong relative mx-auto mt-12 max-w-3xl rounded-3xl p-8 text-center sm:p-10"
         >
-          <Quote className="mx-auto h-8 w-8 text-quantum-navy-light/50" />
+          <Quote className="mx-auto h-8 w-8 text-quantum-cyan/50" />
           <p className="mt-4 text-balance text-xl font-semibold leading-snug text-foreground sm:text-2xl">
             No solo te entregamos una batería.{" "}
             <span className="gradient-text">
@@ -109,7 +109,7 @@ export function LifetimePartner() {
           {pillars.map(({ icon: Icon, title, description }) => (
             <StaggerItem key={title}>
               <div className="h-full rounded-2xl border border-foreground/10 bg-foreground/[0.02] p-5">
-                <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground/10 bg-gradient-to-br from-quantum-navy/30 to-quantum-navy-light/20 text-quantum-navy-light">
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground/10 bg-gradient-to-br from-quantum-navy/30 to-quantum-cyan/20 text-quantum-cyan">
                   <Icon className="h-5 w-5" strokeWidth={1.75} />
                 </div>
                 <h3 className="mt-4 text-sm font-semibold text-foreground">{title}</h3>

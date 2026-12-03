@@ -41,7 +41,7 @@ export function BmsSystem() {
             {features.map(({ icon: Icon, title, description }) => (
               <StaggerItem key={title}>
                 <div className="flex gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-foreground/10 bg-muted text-quantum-navy-light">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-foreground/10 bg-muted text-quantum-cyan">
                     <Icon className="h-5 w-5" strokeWidth={1.75} />
                   </div>
                   <div>
@@ -65,13 +65,13 @@ export function BmsSystem() {
         >
           <div className="mb-6 flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <Activity className="h-4 w-4 text-quantum-navy-light" />
+              <Activity className="h-4 w-4 text-quantum-cyan" />
               <span className="font-mono text-xs uppercase tracking-widest text-foreground/60">
                 BMS · Estado del Pack
               </span>
             </div>
-            <span className="flex items-center gap-1.5 rounded-full border border-quantum-navy-light/30 bg-quantum-navy-light/10 px-2.5 py-1 text-[0.65rem] font-medium text-quantum-navy-light">
-              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-quantum-navy-light" />
+            <span className="flex items-center gap-1.5 rounded-full border border-quantum-cyan/30 bg-quantum-cyan/10 px-2.5 py-1 text-[0.65rem] font-medium text-quantum-cyan">
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-quantum-cyan" />
               En línea
             </span>
           </div>
@@ -93,7 +93,7 @@ export function BmsSystem() {
                       className={`absolute bottom-0 w-full rounded-full ${
                         isWarning
                           ? "bg-amber-400"
-                          : "bg-[linear-gradient(180deg,#4968A2,#00205B)]"
+                          : "bg-[linear-gradient(180deg,#00D4FF,#00205B)]"
                       }`}
                     />
                   </div>

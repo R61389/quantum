@@ -56,7 +56,7 @@ export function IndustrialSolutions() {
     <section id="industrial" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_0%,rgba(73,104,162,0.18),transparent)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_0%,rgba(0,212,255,0.18),transparent)]"
       />
       <div className="container relative">
         <div className="mx-auto max-w-2xl text-center">
@@ -78,7 +78,7 @@ export function IndustrialSolutions() {
         {/* montacargas showcase */}
         <div className="mx-auto mt-16 grid max-w-5xl items-center gap-10 rounded-3xl border border-foreground/10 bg-foreground/[0.02] p-8 lg:grid-cols-2 lg:gap-12 lg:p-12">
           <div>
-            <span className="text-xs font-medium uppercase tracking-[0.2em] text-quantum-navy-light">
+            <span className="text-xs font-medium uppercase tracking-[0.2em] text-quantum-cyan">
               Protagonista Industrial
             </span>
             <h3 className="mt-3 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
@@ -87,7 +87,7 @@ export function IndustrialSolutions() {
             <ul className="mt-6 space-y-4">
               {forkliftBenefits.map(({ icon: Icon, text }) => (
                 <li key={text} className="flex items-start gap-3">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-foreground/10 bg-muted text-quantum-navy-light">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-foreground/10 bg-muted text-quantum-cyan">
                     <Icon className="h-4 w-4" strokeWidth={1.75} />
                   </span>
                   <span className="text-sm leading-relaxed text-muted-foreground">{text}</span>
@@ -146,14 +146,14 @@ export function IndustrialSolutions() {
 
         {/* other industrial applications */}
         <div className="mt-16">
-          <p className="text-center text-sm font-medium uppercase tracking-[0.2em] text-quantum-navy-light">
+          <p className="text-center text-sm font-medium uppercase tracking-[0.2em] text-quantum-cyan">
             Más allá de montacargas
           </p>
           <StaggerGroup className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {otherApplications.map(({ icon: Icon, title, description }) => (
               <StaggerItem key={title}>
                 <div className="h-full rounded-2xl border border-foreground/10 bg-foreground/[0.02] p-5">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground/10 bg-gradient-to-br from-quantum-navy/30 to-quantum-navy-light/20 text-quantum-navy-light">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground/10 bg-gradient-to-br from-quantum-navy/30 to-quantum-cyan/20 text-quantum-cyan">
                     <Icon className="h-5 w-5" strokeWidth={1.75} />
                   </div>
                   <h4 className="mt-4 text-sm font-semibold text-foreground">{title}</h4>
@@ -171,7 +171,7 @@ export function IndustrialSolutions() {
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-1.5 text-sm font-medium text-quantum-navy-light hover:text-white"
+            className="group inline-flex items-center gap-1.5 text-sm font-medium text-quantum-cyan hover:text-white"
           >
             <MessageCircle className="h-3.5 w-3.5" />
             Hablar con un ingeniero comercial

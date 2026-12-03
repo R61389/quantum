@@ -89,12 +89,12 @@ export function Solutions() {
                   className="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
                   style={{
                     background:
-                      "radial-gradient(500px circle at 50% 0%, rgba(73,104,162,0.2), transparent 60%)",
+                      "radial-gradient(500px circle at 50% 0%, rgba(0,212,255,0.2), transparent 60%)",
                   }}
                 />
                 <div className="relative">
                   <div className="flex items-center gap-3">
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-foreground/10 bg-gradient-to-br from-quantum-navy/30 to-quantum-navy-light/20 text-quantum-navy-light transition-colors group-hover:text-white">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-foreground/10 bg-gradient-to-br from-quantum-navy/30 to-quantum-cyan/20 text-quantum-cyan transition-colors group-hover:text-white">
                       <Icon className="h-6 w-6" strokeWidth={1.75} />
                     </div>
                     <h3 className="text-lg font-semibold text-foreground">{title}</h3>
@@ -103,7 +103,7 @@ export function Solutions() {
                   <dl className="mt-6 space-y-4 border-t border-foreground/10 pt-5">
                     {fields.map(({ key, label }) => (
                       <div key={key}>
-                        <dt className="text-[0.65rem] font-medium uppercase tracking-[0.15em] text-quantum-navy-light">
+                        <dt className="text-[0.65rem] font-medium uppercase tracking-[0.15em] text-quantum-cyan">
                           {label}
                         </dt>
                         <dd className="mt-1 text-sm leading-relaxed text-muted-foreground">
@@ -113,7 +113,7 @@ export function Solutions() {
                     ))}
                   </dl>
 
-                  <div className="mt-5 flex items-center gap-1.5 rounded-lg border border-quantum-navy-light/20 bg-quantum-navy-light/[0.06] px-3 py-2 text-xs font-medium text-quantum-navy-light">
+                  <div className="mt-5 flex items-center gap-1.5 rounded-lg border border-quantum-cyan/20 bg-quantum-cyan/[0.06] px-3 py-2 text-xs font-medium text-quantum-cyan">
                     <TrendingUp className="h-3.5 w-3.5 shrink-0" />
                     Diseñado para ROI medible, no solo especificación técnica
                   </div>
@@ -132,7 +132,7 @@ export function Solutions() {
         >
           <button
             onClick={() => openAssistant("comercial")}
-            className="group inline-flex items-center gap-1.5 text-sm font-medium text-quantum-navy-light hover:text-white"
+            className="group inline-flex items-center gap-1.5 text-sm font-medium text-quantum-cyan hover:text-white"
           >
             ¿Tu caso no encaja en ninguna? Cuéntanos tu proyecto
             <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />

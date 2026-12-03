@@ -52,7 +52,7 @@ export function LifecycleRecycling() {
             viewport={{ once: true, margin: "-20%" }}
             transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
             style={{ transformOrigin: "left" }}
-            className="absolute left-0 top-6 hidden h-px w-full bg-gradient-to-r from-quantum-navy via-quantum-navy-light to-quantum-navy-mid lg:block"
+            className="absolute left-0 top-6 hidden h-px w-full bg-gradient-to-r from-quantum-navy via-quantum-cyan to-quantum-navy-mid lg:block"
           />
 
           <div className="grid gap-10 lg:grid-cols-5 lg:gap-6">
@@ -71,13 +71,13 @@ export function LifecycleRecycling() {
                     className={`relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border bg-background ${
                       isLast
                         ? "border-quantum-lithium/50 text-quantum-lithium shadow-[0_0_20px_-4px_rgba(0,230,138,0.55)]"
-                        : "border-quantum-navy-light/50 text-quantum-navy-light shadow-[0_0_20px_-4px_rgba(73,104,162,0.55)]"
+                        : "border-quantum-cyan/50 text-quantum-cyan shadow-[0_0_20px_-4px_rgba(0,212,255,0.55)]"
                     }`}
                   >
                     <Icon className="h-5 w-5" strokeWidth={1.75} />
                   </div>
                   <div>
-                    <span className={`font-mono text-xs ${isLast ? "text-quantum-lithium" : "text-quantum-navy-light"}`}>
+                    <span className={`font-mono text-xs ${isLast ? "text-quantum-lithium" : "text-quantum-cyan"}`}>
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <h3 className="mt-1 text-base font-semibold text-foreground">{title}</h3>

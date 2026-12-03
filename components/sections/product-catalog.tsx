@@ -117,10 +117,10 @@ export function ProductCatalog() {
                 <StaggerItem key={product.id}>
                   <div className="flex h-full flex-col rounded-2xl border border-foreground/10 bg-foreground/[0.02] p-6">
                     <div className="flex items-center justify-between">
-                      <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground/10 bg-gradient-to-br from-quantum-navy/30 to-quantum-navy-light/20 text-quantum-navy-light">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground/10 bg-gradient-to-br from-quantum-navy/30 to-quantum-cyan/20 text-quantum-cyan">
                         <BatteryCharging className="h-5 w-5" strokeWidth={1.75} />
                       </span>
-                      <span className="rounded-full border border-quantum-navy-light/20 bg-quantum-navy-light/[0.06] px-2.5 py-1 text-[0.65rem] font-medium text-quantum-navy-light">
+                      <span className="rounded-full border border-quantum-cyan/20 bg-quantum-cyan/[0.06] px-2.5 py-1 text-[0.65rem] font-medium text-quantum-cyan">
                         {product.tipoQuimico}
                       </span>
                     </div>

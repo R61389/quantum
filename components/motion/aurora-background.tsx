@@ -12,7 +12,7 @@ interface AuroraBackgroundProps {
 
 const blobs = [
   {
-    color: "rgba(73,104,162,0.4)",
+    color: "rgba(0,212,255,0.4)",
     size: "46rem",
     start: { top: "-12%", left: "2%" },
     drift: { x: [0, 70, -25, 0], y: [0, 50, 20, 0] },
@@ -26,7 +26,7 @@ const blobs = [
     duration: 32,
   },
   {
-    color: "rgba(73,104,162,0.35)",
+    color: "rgba(0,212,255,0.35)",
     size: "38rem",
     start: { top: "42%", left: "-6%" },
     drift: { x: [0, 45, -35, 0], y: [0, -35, 25, 0] },

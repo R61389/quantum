@@ -29,7 +29,7 @@ export function EngineeringLab() {
     <section id="laboratorio" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,rgba(73,104,162,0.1),transparent)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,rgba(0,212,255,0.1),transparent)]"
       />
       <div className="container relative">
         <div className="mx-auto max-w-2xl text-center">
@@ -59,7 +59,7 @@ export function EngineeringLab() {
                   animate={{ x: ["-100%", "100%"] }}
                   transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
                 />
-                <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-foreground/10 bg-muted text-quantum-navy-light">
+                <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-foreground/10 bg-muted text-quantum-cyan">
                   <Icon className="h-5 w-5" strokeWidth={1.75} />
                 </div>
                 <h3 className="mt-4 text-base font-semibold text-foreground">{title}</h3>
@@ -86,7 +86,7 @@ function ScrollProof() {
     >
       {proofPoints.map((point) => (
         <div key={point} className="flex items-center gap-2.5">
-          <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-quantum-navy-light shadow-[0_0_8px_2px_rgba(73,104,162,0.6)]" />
+          <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-quantum-cyan shadow-[0_0_8px_2px_rgba(0,212,255,0.6)]" />
           <span className="text-sm text-foreground/75">{point}</span>
         </div>
       ))}

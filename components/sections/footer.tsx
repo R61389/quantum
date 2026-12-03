@@ -1,4 +1,5 @@
-import { Zap, Mail, Phone, MapPin, Linkedin, Instagram, Facebook, Youtube } from "lucide-react";
+import Image from "next/image";
+import { Mail, Phone, MapPin, Linkedin, Instagram, Facebook, Youtube } from "lucide-react";
 
 const footerNav = {
   Empresa: [
@@ -39,10 +40,14 @@ export function Footer() {
       <div className="container">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <a href="#top" className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[linear-gradient(135deg,#00205B,#00D4FF)]">
-                <Zap className="h-5 w-5 text-white" strokeWidth={2.5} />
-              </span>
+            <a href="#top" className="flex items-center gap-2">
+              <Image
+                src="/images/brand/quantum-icon.png"
+                alt="Quantum Batteries"
+                width={807}
+                height={481}
+                className="h-9 w-auto object-contain"
+              />
               <span className="text-sm font-semibold tracking-tight text-foreground">
                 QUANTUM <span className="text-foreground/50">BATTERIES</span>
               </span>

@@ -1,8 +1,8 @@
 "use client";
 
 import { motion } from "motion/react";
+import Image from "next/image";
 import {
-  MapPin,
   Headset,
   Wrench,
   Stethoscope,
@@ -24,9 +24,6 @@ const coveragePoints = [
   { icon: User, label: "Atención a particulares" },
 ];
 
-/** Stylized "national network" badge — deliberately abstract rather than a
- * surveyed-grade map outline, since the claim here is reach, not specific
- * branch locations (none are confirmed to list). */
 function CoverageBadge() {
   return (
     <div className="relative mx-auto flex h-72 w-72 items-center justify-center">
@@ -39,11 +36,13 @@ function CoverageBadge() {
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: ring * 0.5 }}
         />
       ))}
-      <div className="glass-strong relative flex h-32 w-32 flex-col items-center justify-center rounded-full">
-        <MapPin className="h-6 w-6 text-quantum-cyan" />
-        <span className="mt-1.5 text-xs font-semibold uppercase tracking-[0.15em] text-foreground">
-          Bolivia
-        </span>
+      <div className="relative h-36 w-36">
+        <Image
+          src="/images/brand/bolivia-flag-map.png"
+          alt="Bolivia"
+          fill
+          className="object-contain drop-shadow-[0_0_24px_rgba(0,212,255,0.3)]"
+        />
       </div>
       {Array.from({ length: 8 }).map((_, i) => {
         const angle = (i / 8) * Math.PI * 2;

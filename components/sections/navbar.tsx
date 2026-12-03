@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
+import Image from "next/image";
 import { Menu, X, ChevronDown } from "lucide-react";
 
 import { MagneticButton } from "@/components/motion/magnetic-button";
@@ -60,9 +61,15 @@ const WHATSAPP_CTA_MESSAGE =
 
 function QuantumMark() {
   return (
-    <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[linear-gradient(135deg,#00205B,#00BFFF)]">
-      <span className="absolute inset-0 rounded-xl border border-white/20" />
-      <span className="font-mono text-lg font-bold text-white">Q</span>
+    <span className="relative flex h-10 w-12 shrink-0 items-center justify-center">
+      <Image
+        src="/images/brand/quantum-icon.png"
+        alt="Quantum Batteries"
+        width={807}
+        height={481}
+        className="h-full w-full object-contain"
+        priority
+      />
     </span>
   );
 }

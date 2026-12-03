@@ -28,6 +28,7 @@ export default function Home() {
         <Hero />
         <TrustedBy />
         <IndustrialSolutions />
+        <Process />
         <QuoteBuilder />
         <ProductCatalog />
         <LeadAcidVsLithium />
@@ -40,7 +41,6 @@ export default function Home() {
         <TechComparison />
         <EngineeringLab />
         <BmsSystem />
-        <Process />
         <TechNotes />
         <FAQ />
         <FinalCTA />

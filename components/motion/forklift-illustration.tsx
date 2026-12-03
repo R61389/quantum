@@ -15,7 +15,7 @@ type Technology = "litio" | "plomo";
 
 const BATTERY_BY_TECH = {
   litio: {
-    label: "Li",
+    label: "QUANTUM",
     box: { x: 68, y: 100, width: 92, height: 30 },
     fill: "rgba(73,104,162,0.35)",
     stroke: "rgba(0,191,255,0.8)",
@@ -23,7 +23,7 @@ const BATTERY_BY_TECH = {
     glow: true,
   },
   plomo: {
-    label: "Pb",
+    label: "GENÉRICA",
     box: { x: 54, y: 92, width: 120, height: 46 },
     fill: "rgba(120,120,128,0.3)",
     stroke: "rgba(168,176,184,0.6)",
@@ -91,10 +91,11 @@ export function ForkliftIllustration({ interactive = true, className }: Forklift
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
             textAnchor="middle"
-            fontSize="11"
+            fontSize="8"
+            letterSpacing="0.05em"
             fontFamily="monospace"
             fill={battery.textColor}
-            fontWeight={600}
+            fontWeight={700}
           >
             {battery.label}
           </motion.text>

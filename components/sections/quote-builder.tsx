@@ -136,6 +136,7 @@ export function QuoteBuilder() {
           <TextReveal
             as="h2"
             text="Cuéntanos qué necesitas, nosotros calculamos el resto"
+            accentLastWords={1}
             className="mx-auto mt-5 justify-center text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl"
           />
           <p className="mx-auto mt-4 max-w-lg text-balance text-muted-foreground">

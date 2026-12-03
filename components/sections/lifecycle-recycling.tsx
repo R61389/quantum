@@ -34,6 +34,8 @@ export function LifecycleRecycling() {
           <TextReveal
             as="h2"
             text="La energía también necesita un futuro responsable"
+            accentLastWords={1}
+            accentClassName="text-quantum-lithium"
             className="mx-auto mt-5 justify-center text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl"
           />
           <p className="mx-auto mt-4 max-w-lg text-balance text-muted-foreground">
@@ -54,38 +56,47 @@ export function LifecycleRecycling() {
           />
 
           <div className="grid gap-10 lg:grid-cols-5 lg:gap-6">
-            {stages.map(({ icon: Icon, title, description }, i) => (
-              <motion.div
-                key={title}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-15%" }}
-                transition={{ duration: 0.6, delay: i * 0.12, ease: [0.16, 1, 0.3, 1] }}
-                className="flex gap-5 lg:flex-col lg:gap-4"
-              >
-                <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-quantum-navy-light/50 bg-background text-quantum-navy-light shadow-[0_0_20px_-4px_rgba(73,104,162,0.55)]">
-                  <Icon className="h-5 w-5" strokeWidth={1.75} />
-                </div>
-                <div>
-                  <span className="font-mono text-xs text-quantum-navy-light">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="mt-1 text-base font-semibold text-foreground">{title}</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{description}</p>
-                </div>
-              </motion.div>
-            ))}
+            {stages.map(({ icon: Icon, title, description }, i) => {
+              const isLast = i === stages.length - 1;
+              return (
+                <motion.div
+                  key={title}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-15%" }}
+                  transition={{ duration: 0.6, delay: i * 0.12, ease: [0.16, 1, 0.3, 1] }}
+                  className="flex gap-5 lg:flex-col lg:gap-4"
+                >
+                  <div
+                    className={`relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border bg-background ${
+                      isLast
+                        ? "border-quantum-lithium/50 text-quantum-lithium shadow-[0_0_20px_-4px_rgba(0,230,138,0.55)]"
+                        : "border-quantum-navy-light/50 text-quantum-navy-light shadow-[0_0_20px_-4px_rgba(73,104,162,0.55)]"
+                    }`}
+                  >
+                    <Icon className="h-5 w-5" strokeWidth={1.75} />
+                  </div>
+                  <div>
+                    <span className={`font-mono text-xs ${isLast ? "text-quantum-lithium" : "text-quantum-navy-light"}`}>
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <h3 className="mt-1 text-base font-semibold text-foreground">{title}</h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{description}</p>
+                  </div>
+                </motion.div>
+              );
+            })}
           </div>
         </div>
 
-        <StaggerGroup className="mx-auto mt-16 max-w-2xl space-y-3 rounded-2xl border border-foreground/10 bg-foreground/[0.02] p-6 sm:p-8">
-          <p className="mb-2 text-xs font-medium uppercase tracking-wide text-quantum-navy-light">
+        <StaggerGroup className="mx-auto mt-16 max-w-2xl space-y-3 rounded-2xl border border-quantum-lithium/15 bg-quantum-lithium/[0.03] p-6 sm:p-8">
+          <p className="mb-2 text-xs font-medium uppercase tracking-wide text-quantum-lithium">
             Nuestro programa de reciclaje incluye
           </p>
           {programPoints.map((point) => (
             <StaggerItem key={point}>
               <div className="flex items-start gap-2.5">
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-quantum-navy-light" />
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-quantum-lithium" />
                 <span className="text-sm text-muted-foreground">{point}</span>
               </div>
             </StaggerItem>

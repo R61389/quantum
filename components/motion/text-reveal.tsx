@@ -15,6 +15,10 @@ interface TextRevealProps {
    * where whileInView's IntersectionObserver can race with sibling layout
    * animations and never fire for the very first word. */
   trigger?: "whileInView" | "mount";
+  /** Highlights the last N words in `accentClassName` (default cyan) — the
+   * "one accent word to close the headline" pattern. */
+  accentLastWords?: number;
+  accentClassName?: string;
 }
 
 /**
@@ -28,6 +32,8 @@ export function TextReveal({
   delay = 0,
   wordDelay = 0.06,
   trigger = "whileInView",
+  accentLastWords = 0,
+  accentClassName = "text-quantum-cyan",
 }: TextRevealProps) {
   const words = text.split(" ");
   const tags = { h1: motion.h1, h2: motion.h2, h3: motion.h3, p: motion.p } as const;
@@ -47,6 +53,7 @@ export function TextReveal({
                 whileInView: { opacity: 1, y: 0, filter: "blur(0px)" },
                 viewport: { once: true, margin: "-10%" },
               };
+        const isAccent = accentLastWords > 0 && i >= words.length - accentLastWords;
         return (
           <motion.span
             key={`${word}-${i}`}
@@ -56,7 +63,7 @@ export function TextReveal({
               delay: delay + i * wordDelay,
               ease: [0.16, 1, 0.3, 1],
             }}
-            className="mr-[0.28em] inline-block will-change-transform"
+            className={cn("mr-[0.28em] inline-block will-change-transform", isAccent && accentClassName)}
           >
             {word}
           </motion.span>

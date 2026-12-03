@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
-import { ArrowRight, MessageCircle, ChevronDown } from "lucide-react";
+import { ArrowRight, MessageCircle, ChevronDown, ShieldCheck, Cog, HeartHandshake } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -47,6 +47,7 @@ export function Hero() {
             as="h1"
             text="Tu operación no puede detenerse."
             trigger="mount"
+            accentLastWords={1}
             className="mt-6 max-w-xl text-balance text-4xl font-semibold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-[3.4rem]"
           />
 
@@ -89,16 +90,18 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 1 }}
-            className="mt-14 flex flex-wrap items-center gap-x-10 gap-y-4 border-t border-foreground/10 pt-8"
+            className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-foreground/10 pt-8"
           >
             {[
-              ["Diseño a Medida", "Cada solución, adaptada a tu operación"],
-              ["Soporte de por Vida", "Te acompañamos, no solo vendemos"],
-              ["100% Bolivia", "Ingeniería y soporte local"],
-            ].map(([title, sub]) => (
-              <div key={title}>
-                <p className="text-sm font-semibold text-foreground">{title}</p>
-                <p className="text-xs text-muted-foreground">{sub}</p>
+              { Icon: ShieldCheck, label: "Soporte técnico en toda Bolivia" },
+              { Icon: Cog, label: "Ingeniería y soluciones a medida" },
+              { Icon: HeartHandshake, label: "Acompañamiento durante toda la vida útil" },
+            ].map(({ Icon, label }) => (
+              <div key={label} className="flex items-center gap-2.5">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-foreground/10 bg-foreground/[0.03] text-quantum-cyan">
+                  <Icon className="h-4 w-4" strokeWidth={1.75} />
+                </span>
+                <p className="max-w-[9rem] text-xs font-medium text-foreground/80">{label}</p>
               </div>
             ))}
           </motion.div>
@@ -108,12 +111,26 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.94 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-          className="glass-strong hidden rounded-3xl p-6 lg:block"
+          className="glass-strong relative hidden overflow-hidden rounded-3xl p-6 lg:block"
         >
-          <p className="text-center text-xs font-medium uppercase tracking-[0.2em] text-quantum-navy-light">
+          {/* warehouse-cue shelving lines */}
+          <div
+            aria-hidden
+            className="absolute inset-0 opacity-30"
+            style={{
+              backgroundImage:
+                "repeating-linear-gradient(90deg, rgba(0,191,255,0.08) 0px, rgba(0,191,255,0.08) 1px, transparent 1px, transparent 42px)",
+            }}
+          />
+          <div
+            aria-hidden
+            className="absolute inset-x-8 bottom-10 h-16 rounded-full bg-quantum-cyan/20 blur-3xl"
+          />
+
+          <p className="relative text-center text-xs font-medium uppercase tracking-[0.2em] text-quantum-cyan">
             Energía Industrial en Marcha
           </p>
-          <div className="mt-4">
+          <div className="relative mt-4">
             <ForkliftIllustration interactive={false} />
           </div>
         </motion.div>

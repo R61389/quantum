@@ -13,7 +13,7 @@ export function FinalCTA() {
   const { openAssistant } = useAssistant();
 
   return (
-    <section className="relative overflow-hidden py-28 lg:py-36">
+    <section id="contacto" className="relative scroll-mt-28 overflow-hidden py-28 lg:py-36">
       <div className="absolute inset-0 bg-aurora-mesh" aria-hidden="true" />
       <MouseGlow size={640} color="rgba(73,104,162,0.28)" />
       <motion.div

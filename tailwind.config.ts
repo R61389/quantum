@@ -55,10 +55,12 @@ const config: Config = {
           "navy-mid": "#163269",
           "navy-light": "#4968A2",
           white: "#FFFFFF",
-          // Energetic accent tier — used sparingly for high-intent CTAs,
-          // active states and data highlights, never as a base surface.
+          // Energetic accent tier — cyan is the primary tech accent
+          // (CTAs, active states, data highlights); green is reserved for
+          // positive/eco/recycling contexts only — never a base surface.
           electric: "#00BFFF",
           cyan: "#00D4FF",
+          lithium: "#00E68A",
         },
       },
       borderRadius: {

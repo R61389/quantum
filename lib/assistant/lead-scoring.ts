@@ -1,11 +1,21 @@
 export type Application = "Solar" | "Montacargas" | "Electromovilidad" | "Personalizada";
 export type UnitsRange = "1-4" | "5-19" | "20+";
 export type LeadTier = "tibio" | "caliente" | "prioritario";
+export type Segmento = "particular" | "empresa";
+export type ProblemaActual =
+  | "Se descarga muy rápido"
+  | "Ya no carga"
+  | "Se dañó o no enciende"
+  | "Quiero mejorar el rendimiento"
+  | "Otro";
 
 export interface LeadAnswers {
   aplicacion: Application;
   usaBaterias: "si" | "no";
   unidades: UnitsRange;
+  /** Descriptive context, not part of the point score below. */
+  segmento?: Segmento;
+  problema?: ProblemaActual;
 }
 
 export interface LeadScoreResult {

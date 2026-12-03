@@ -14,10 +14,14 @@ function buildSummaryMessage(collected: CollectedContext): string {
     const { answers, score } = collected.lead;
     lines.push(
       `📊 ${score.tierLabel} (${score.score}/${score.maxScore} pts)`,
+      `→ Perfil: ${answers.segmento === "empresa" ? "Empresa" : "Particular"}`,
       `→ Aplicación: ${answers.aplicacion}`,
-      `→ ¿Usa baterías hoy?: ${answers.usaBaterias === "si" ? "Sí" : "No"}`,
-      `→ Unidades requeridas: ${answers.unidades}`
+      `→ ¿Usa baterías hoy?: ${answers.usaBaterias === "si" ? "Sí" : "No"}`
     );
+    if (answers.problema) {
+      lines.push(`→ Problema actual: ${answers.problema}`);
+    }
+    lines.push(`→ Unidades requeridas: ${answers.unidades}`);
   }
 
   if (collected.diagnostico) {

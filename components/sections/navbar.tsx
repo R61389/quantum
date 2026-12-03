@@ -9,12 +9,11 @@ import { MagneticButton } from "@/components/motion/magnetic-button";
 import { useAssistant } from "@/components/assistant/context";
 
 const links = [
-  { href: "#soluciones", label: "Soluciones" },
+  { href: "#cotizador", label: "Cotizador" },
+  { href: "#industrial", label: "Industrial" },
+  { href: "#plomo-vs-litio", label: "Plomo vs Litio" },
   { href: "#garantia", label: "Garantía" },
-  { href: "#tecnologia", label: "Tecnología" },
-  { href: "#laboratorio", label: "Laboratorio" },
-  { href: "#casos-de-exito", label: "Casos de Éxito" },
-  { href: "#proceso", label: "Proceso" },
+  { href: "#soporte-bolivia", label: "Soporte Bolivia" },
   { href: "#faq", label: "FAQ" },
 ];
 

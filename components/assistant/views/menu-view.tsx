@@ -1,4 +1,4 @@
-import { HelpCircle, Stethoscope, ScanSearch, Calculator, MessageCircle, Sparkles, ArrowRight } from "lucide-react";
+import { HelpCircle, Stethoscope, ScanSearch, Calculator, MessageCircle, Sparkles, ArrowRight, FileSliders } from "lucide-react";
 
 import { useAssistant } from "../context";
 import { buildWhatsAppLink, DEFAULT_WHATSAPP_MESSAGE } from "@/lib/assistant/whatsapp";
@@ -31,14 +31,14 @@ const actions = [
 ];
 
 export function MenuView() {
-  const { setMode } = useAssistant();
+  const { setMode, closeAssistant } = useAssistant();
 
   return (
     <div>
       <p className="text-sm leading-relaxed text-muted-foreground">
-        Soy el asesor comercial de Quantum Batteries. Cuéntame tu proyecto y
-        te conecto con la solución y el asesor adecuados — o resuelve una
-        duda técnica primero, tú decides.
+        Soy Quantum Assistant. Cuéntame tu proyecto y te conecto con la
+        solución y el asesor adecuados — o resuelve una duda técnica
+        primero, tú decides.
       </p>
 
       <button
@@ -61,6 +61,21 @@ export function MenuView() {
       </button>
 
       <div className="mt-3 grid gap-3">
+        <a
+          href="#cotizador"
+          onClick={closeAssistant}
+          className="group flex items-start gap-3 rounded-2xl border border-foreground/10 bg-foreground/[0.02] p-4 text-left transition-colors hover:border-primary/40 hover:bg-foreground/[0.04]"
+        >
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-foreground/10 bg-muted text-quantum-navy-light">
+            <FileSliders className="h-5 w-5" strokeWidth={1.75} />
+          </span>
+          <span>
+            <span className="block text-sm font-semibold text-foreground">Usar el Cotizador</span>
+            <span className="mt-0.5 block text-xs leading-relaxed text-muted-foreground">
+              Ingresa tus especificaciones y obtén alternativas al instante.
+            </span>
+          </span>
+        </a>
         {actions.map(({ mode, icon: Icon, title, description }) => (
           <button
             key={mode}

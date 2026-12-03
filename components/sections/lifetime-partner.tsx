@@ -93,10 +93,15 @@ export function LifetimePartner() {
         >
           <Quote className="mx-auto h-8 w-8 text-quantum-navy-light/50" />
           <p className="mt-4 text-balance text-xl font-semibold leading-snug text-foreground sm:text-2xl">
-            No solo vendemos una batería.{" "}
+            No solo te entregamos una batería.{" "}
             <span className="gradient-text">
               Te acompañamos durante toda su vida útil.
             </span>
+          </p>
+          <p className="mx-auto mt-4 max-w-xl text-balance text-sm leading-relaxed text-muted-foreground">
+            En Quantum Batteries, nuestra relación contigo no termina con la
+            compra. Te acompañamos con asesoramiento y soporte técnico para
+            que tu batería siga trabajando contigo durante toda su vida útil.
           </p>
         </motion.div>
 
